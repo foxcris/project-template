@@ -1,0 +1,24 @@
+# .gitignore — generisch (anpassen je Sprache)
+
+# Secrets & Credentials — NIE committen
+*.env
+.env
+*creds.json
+*secret*
+!secrets-example*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.coverage
+uv.lock.bak
+
+# Node (falls verwendet)
+node_modules/
+
+# Editor/OS
+*.swp
+.DS_Store
