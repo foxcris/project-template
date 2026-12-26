@@ -75,3 +75,21 @@ wird pro Projekt angepasst, ohne die Kernregeln zu entfernen.
   `Co-Authored-By: Mistral Vibe <vibe@mistral.ai>`.
 - Nie direkt auf den Default-Branch pushen, wenn ein PR vorgesehen
   ist; Force-Push nur mit ausdrücklicher Freigabe.
+
+## 8. Agent-Arbeitsweise
+
+- „Prüfen heißt prüfen": Aufforderungen wie „prüfe", „checke" oder
+  „warum funktioniert X nicht?" bedeuten nur untersuchen und den
+  Befund samt Lösungsvorschlag berichten — keine Fixes, keine
+  Config-, Playbook- oder Deploy-Änderungen ohne Freigabe.
+- Freigabe vor Umsetzung: Vor jedem Fix und jeder Änderung den Plan
+  als Klartext zeigen (was, warum, betroffene Stellen) und die
+  ausdrückliche Freigabe abwarten — auch bei offensichtlichen
+  Lösungen.
+- Handeln statt spekulieren: Tatsächliche Dateien, Logs und Checks
+  auslesen, nicht über vermuteten Inhalt hinweg argumentieren.
+- Schreiboperationen nur im Projekt-Working-Directory; temporäre
+  Dateien in lokalem tmp/ anlegen und zeitnah löschen.
+- Bei einem Secret-Leak (Ausgabe eines Werts in Logs oder
+  Transkript): sofort melden, betroffene Secrets rotieren, Vorfall
+  dokumentieren.
