@@ -30,6 +30,7 @@ und Testdokumentation, Datenschutz-Vorgaben und CI-Pipeline.
 
 ```
 AGENTS.md
+CHANGELOG.md
 docs/
   requirements.md      # REQ-### Tabelle
   test-plan.md         # TEST-### ↔ REQ-Traceability
@@ -38,4 +39,7 @@ docs/
 tests/
   test_requirements_coverage.py   # Meta-Test (nicht deaktivieren)
   test_example.py                 # Referenz-Muster (# REQ-001)
+.github/
+  workflows/ci.yml     # lint (ruff) + pytest + trivy
+  dependabot.yml       # wöchentliche Dependency-Updates
 ```
