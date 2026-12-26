@@ -24,6 +24,8 @@ wird pro Projekt angepasst, ohne die Kernregeln zu entfernen.
   wird. Er ist niemals zu deaktivieren oder zu löschen.
 - Test-IDs (`TEST-###`) werden im Test-Kommentar und im Testplan
   (`docs/test-plan.md`) gepflegt.
+- Releases folgen SemVer, werden getaggt und im `CHANGELOG.md`
+  (Keep-a-Changelog-Format) geführt.
 
 ## 3. Datenschutz und Verschlüsselung („Herr der eigenen Daten")
 

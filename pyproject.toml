@@ -1,0 +1,9 @@
+[project]
+name = "project-template"
+version = "0.1.0"
+description = "Template with project rules, requirements docs and CI"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff"]
