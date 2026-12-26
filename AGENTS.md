@@ -78,6 +78,17 @@ wird pro Projekt angepasst, ohne die Kernregeln zu entfernen.
 - Nie direkt auf den Default-Branch pushen, wenn ein PR vorgesehen
   ist; Force-Push nur mit ausdrücklicher Freigabe.
 
+## 10. Branches und Tags
+
+- Default-Branch `main` ist geschützt: keine direkten Commits,
+  keine Force-Pushes; Änderungen nur über PR + Review.
+- Feature-/Task-Branches: `feat/<kurz>` oder `fix/<kurz>`,
+  kurzlebig; nach erfolgreichem Merge remote und lokal löschen.
+- Merge ohne eigenen Kommentar-Commit (Standard-Merge des PR-Tools).
+- Tags: `vMAJOR.MINOR.PATCH` (SemVer), annotierte Tags
+  (`git tag -a vX.Y.Z`), nur von Maintainern; ein Release-Tag
+  verweist auf einen Commit, dessen CHANGELOG-Eintrag existiert.
+
 ## 9. KI-Code und Supply Chain
 
 - Package-Namen aus KI-Vorschlägen sind vor der Installation gegen
