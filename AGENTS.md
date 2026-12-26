@@ -136,3 +136,21 @@ wird pro Projekt angepasst, ohne die Kernregeln zu entfernen.
   dem Nutzer (Abschnitt 8) bleibt unberührt.
 - Regelverstoß in einem Teilergebnis = Zurückweisen mit Begründung,
   nicht stillschweigend korrigieren.
+
+## 12. Issue-Bearbeitung
+
+- Neue Issues werden initial vom Agenten geprüft: Entspricht der
+  Inhalt dem Projektscope (Zugehörigkeit zum Projekt, REQ-Bezug)?
+  Das Prüfergebnis wird im Issue dokumentiert (Kommentar oder Label).
+- Innerhalb des Scopes: Der Agent erarbeitet einen Umsetzungs-
+  vorschlag (betroffene Stellen, Vorgehen, REQ-Zuordnung, Testplan)
+  und legt ihn zur Freigabe vor — die Umsetzung beginnt erst nach
+  ausdrücklicher Freigabe (Abschnitt 8).
+- Außerhalb des Scopes: Keine Umsetzung; Begründung im Issue
+  hinterlegen und ggf. benennen, wo das Thema hingehört.
+- Unklare Issues: Rückfrage im Issue stellen statt zu raten; der
+  Vorschlag folgt, sobald die Frage beantwortet ist.
+- Die Umsetzung erfolgt auf einem Feature-Branch (Abschnitt 10);
+  Commits und PR referenzieren die Issue-Nummer (`fixes #N`).
+- Keine Secrets oder personenbezogenen Daten aus Issues in Prompts
+  oder an externe Dienste weitergeben (Abschnitt 9).
