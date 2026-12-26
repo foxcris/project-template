@@ -12,6 +12,7 @@ und Testdokumentation, Datenschutz-Vorgaben und CI-Pipeline.
    - `docs/test-plan.md` — Testfälle + Traceability (TEST-###)
    - `docs/architecture.md` — Bausteine, Datenflüsse, Betrieb
    - `docs/data-protection.md` — Datenminimierung, Verschlüsselung
+   - `docs/project-facts.md` — projektspezifische Fakten (keine Regeln!)
    - `.github/workflows/ci.yml` — pytest + trivy
 3. `.trivyignore` nur mit Begründung (Kommentarzeile) pflegen.
 
@@ -36,6 +37,7 @@ docs/
   test-plan.md         # TEST-### ↔ REQ-Traceability
   architecture.md
   data-protection.md
+  project-facts.md     # Projektwissen, das keine Regel ist
 tests/
   test_requirements_coverage.py   # Meta-Test (nicht deaktivieren)
   test_example.py                 # Referenz-Muster (# REQ-001)
@@ -43,3 +45,11 @@ tests/
   workflows/ci.yml     # lint (ruff) + pytest + trivy
   dependabot.yml       # wöchentliche Dependency-Updates
 ```
+
+## AGENTS.md vs. docs/project-facts.md
+
+- **AGENTS.md** = verbindliche Regeln; bleibt so nah wie möglich am
+  Template-Text, wird nur minimal projektspezifisch angepasst.
+- **docs/project-facts.md** = projektspezifisches Wissen (Eigenheiten,
+  Fehlercodes, IDs, Einschränkungen, Betrieb) — alles, was kein Regel-
+  charakter hat, gehört hierhin, nicht in die AGENTS.md.

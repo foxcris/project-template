@@ -20,3 +20,6 @@ Versionierung nach [SemVer](https://semver.org/).
   Verifikations-Checkliste)
 - AGENTS.md: Issue-Bearbeitung (Scope-Prüfung, Umsetzungsvorschlag
   zur Freigabe, `fixes #N`-Kopplung)
+- docs/project-facts.md: feste Ablage für projektspezifisches Wissen
+  (Eigenheiten, Fehlercodes, IDs, Einschränkungen, Betrieb) —
+  entlastet die AGENTS.md von Fakten ohne Regelcharakter
