@@ -76,6 +76,18 @@ wird pro Projekt angepasst, ohne die Kernregeln zu entfernen.
 - Nie direkt auf den Default-Branch pushen, wenn ein PR vorgesehen
   ist; Force-Push nur mit ausdrücklicher Freigabe.
 
+## 9. KI-Code und Supply Chain
+
+- Package-Namen aus KI-Vorschlägen sind vor der Installation gegen
+  die Registry zu verifizieren (Schutz vor Slopsquatting); neue
+  Abhängigkeiten nur mit Begründung (REQ-Bezug, Pflege-Status) und
+  Pipeline-Ergebnis aufnehmen.
+- KI-generierte Codeblöcke werden vor dem Merge vollständig reviewt
+  wie fremder Beiträge-Code — das Review wird nie wegen KI-Ursprung
+  ausgesetzt; die Review-Verantwortung trägt der mergeende Mensch.
+- Keine Secrets, personenbezogenen Daten oder lizenzfremde fremde
+  Codebestandteile in Prompts oder an KI-Dienste übermitteln.
+
 ## 8. Agent-Arbeitsweise
 
 - „Prüfen heißt prüfen": Aufforderungen wie „prüfe", „checke" oder
