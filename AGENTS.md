@@ -118,3 +118,21 @@ wird pro Projekt angepasst, ohne die Kernregeln zu entfernen.
 - Tags: `vMAJOR.MINOR.PATCH` (SemVer), annotierte Tags
   (`git tag -a vX.Y.Z`), nur von Maintainern; ein Release-Tag
   verweist auf einen Commit, dessen CHANGELOG-Eintrag existiert.
+
+## 11. Agenten-Orchestrierung
+
+- Bei umfangreichen oder parallelisierbaren Aufgaben arbeitet der
+  steuernde Agent (Master) mit untergeordneten Agenten: Er zerlegt
+  die Arbeit (Analyse, Design, Implementierung, Tests, Review) und
+  verteilt sie gezielt; einzelne große Änderungen durch einen
+  Agenten ohne Kontrolle sind zu vermeiden.
+- Jedes Teilergebnis wird vor der Übernahme vom Master verifiziert:
+  - Tests grün (`uv run pytest tests/ -q`), Lint unauffällig
+  - Umsetzung entspricht den Anforderungen (REQ-IDs) und den Regeln
+    dieser Datei (insbesondere Abschnitte 3–5 und 9)
+  - Diff minimal-invasiv, CHANGED-Marker gesetzt, keine Secrets
+- Delegation überträgt keine Verantwortung: Der Master bleibt für
+  das Gesamtergebnis verantwortlich; die Freigabe-Pflicht gegenüber
+  dem Nutzer (Abschnitt 8) bleibt unberührt.
+- Regelverstoß in einem Teilergebnis = Zurückweisen mit Begründung,
+  nicht stillschweigend korrigieren.
